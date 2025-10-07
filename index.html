@@ -1,0 +1,1779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 10: Environmental Ethics & Complex Systems - Career Integration Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: #1a1a1a;
+            background: linear-gradient(135deg, #e8f5e9 0%, #e1f5fe 100%);
+            min-height: 100vh;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2e7d32 0%, #1976d2 100%);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            border-bottom: 5px solid #1565c0;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .subtitle {
+            margin-top: 0.75rem;
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        nav {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px solid #2e7d32;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 1rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        nav button {
+            background: none;
+            border: none;
+            padding: 0.75rem 1.25rem;
+            margin: 0.25rem;
+            cursor: pointer;
+            font-size: 0.95rem;
+            color: #2e7d32;
+            font-weight: 600;
+            border-radius: 8px;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        nav button:hover {
+            background: #e8f5e9;
+            transform: translateY(-2px);
+        }
+
+        nav button.active {
+            background: #2e7d32;
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .section {
+            display: none;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            animation: fadeIn 0.5s;
+            border-top: 5px solid #2e7d32;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: #2e7d32;
+            margin-bottom: 1.5rem;
+            font-size: 2.3rem;
+            font-weight: 600;
+            border-bottom: 3px solid #2e7d32;
+            padding-bottom: 0.75rem;
+        }
+
+        h3 {
+            color: #1976d2;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            font-weight: 500;
+        }
+
+        h4 {
+            color: #388e3c;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.3rem;
+        }
+
+        .story-box {
+            background: linear-gradient(135deg, #fff3e0 0%, #e1f5fe 100%);
+            border-left: 5px solid #ff6f00;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .story-box h3 {
+            color: #e65100;
+            margin-top: 0;
+        }
+
+        .insight-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #f1f8e9 100%);
+            border-left: 5px solid #2e7d32;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .insight-box h3 {
+            color: #1b5e20;
+            margin-top: 0;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%);
+            border-left: 5px solid #c62828;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .warning-box h3 {
+            color: #b71c1c;
+            margin-top: 0;
+        }
+
+        .method-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #e1f5fe 100%);
+            border-left: 5px solid #1976d2;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+
+        .method-box h4 {
+            color: #0d47a1;
+            margin-top: 0;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-top: 4px solid #2e7d32;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: #2e7d32;
+        }
+
+        .card.palmer {
+            border-top-color: #1976d2;
+        }
+
+        .card.farmer {
+            border-top-color: #388e3c;
+        }
+
+        .card.maathai {
+            border-top-color: #7b1fa2;
+        }
+
+        ul, ol {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.75rem 0;
+        }
+
+        strong {
+            color: #1b5e20;
+            font-weight: 600;
+        }
+
+        .interactive-tool {
+            background: #f5f5f5;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 2px solid #2e7d32;
+        }
+
+        .interactive-tool h3 {
+            color: #2e7d32;
+            margin-top: 0;
+        }
+
+        .scenario-builder {
+            margin: 1.5rem 0;
+        }
+
+        .scenario-item {
+            background: white;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            border-left: 4px solid #1976d2;
+        }
+
+        input[type="text"], input[type="number"], textarea, select {
+            width: 100%;
+            padding: 0.75rem;
+            margin: 0.5rem 0;
+            border: 2px solid #e0e0e0;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus, input[type="number"]:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #2e7d32;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        button.btn {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-family: inherit;
+            font-weight: 600;
+            transition: all 0.3s;
+            margin: 0.5rem 0.25rem;
+        }
+
+        button.btn:hover {
+            background: #1b5e20;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+        }
+
+        button.btn-secondary {
+            background: #1976d2;
+        }
+
+        button.btn-secondary:hover {
+            background: #0d47a1;
+        }
+
+        button.btn-warning {
+            background: #f57c00;
+        }
+
+        button.btn-warning:hover {
+            background: #e65100;
+        }
+
+        .capability-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .capability-item {
+            background: #e8f5e9;
+            padding: 1rem;
+            border-radius: 6px;
+            border-left: 3px solid #2e7d32;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0 2rem 3rem;
+            margin: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, #2e7d32, #1976d2);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -3.5rem;
+            top: 0.5rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #2e7d32;
+            border: 4px solid white;
+            box-shadow: 0 0 0 3px #2e7d32;
+        }
+
+        .quiz-section {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 3px solid #2e7d32;
+        }
+
+        .quiz-question {
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: #f5f5f5;
+            border-radius: 8px;
+        }
+
+        .quiz-question p {
+            font-weight: 600;
+            color: #1b5e20;
+            margin-bottom: 1rem;
+        }
+
+        .quiz-option {
+            display: block;
+            padding: 0.75rem 1rem;
+            margin: 0.5rem 0;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .quiz-option:hover {
+            background: #e8f5e9;
+            border-color: #2e7d32;
+        }
+
+        .quiz-option.correct {
+            background: #c8e6c9;
+            border-color: #2e7d32;
+        }
+
+        .quiz-option.incorrect {
+            background: #ffcdd2;
+            border-color: #c62828;
+        }
+
+        .exercise-box {
+            background: #fff9c4;
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+            border: 3px solid #f57f17;
+        }
+
+        .exercise-box h4 {
+            color: #f57f17;
+            margin-top: 0;
+        }
+
+        footer {
+            background: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin: 0.5rem 0;
+        }
+
+        .highlight {
+            background: #fff9c4;
+            padding: 0.2rem 0.5rem;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: #2e7d32;
+            color: white;
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section {
+                padding: 1.5rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav button {
+                width: 100%;
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .output-display {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+            border: 2px solid #2e7d32;
+            min-height: 100px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+            margin: 1rem 0;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #2e7d32, #1976d2);
+            transition: width 0.5s;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌍 Environmental Ethics & Complex Systems</h1>
+        <p>Learning Career Navigation from Climate Scientists</p>
+        <div class="subtitle">Chapter 10: How Palmer & Farmer's Methods Guide Environmental-Economic Integration</div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><button class="nav-btn active" data-section="overview">Overview</button></li>
+            <li><button class="nav-btn" data-section="palmer">Palmer's Ensemble</button></li>
+            <li><button class="nav-btn" data-section="farmer">Farmer's ABM</button></li>
+            <li><button class="nav-btn" data-section="maathai">Maathai's Proof</button></li>
+            <li><button class="nav-btn" data-section="architecture">Build Strategy</button></li>
+            <li><button class="nav-btn" data-section="capture">Defend Against Capture</button></li>
+            <li><button class="nav-btn" data-section="exercises">Interactive Tools</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Overview Section -->
+        <section id="overview" class="section active">
+            <h2>The Career Planning Crisis at 2 AM</h2>
+
+            <div class="story-box">
+                <h3>🎓 Sam's Discovery</h3>
+                <p>Sam Rodriguez, environmental studies student, is having an existential crisis in the library at 2 AM. Two browser tabs are open:</p>
+                <ul>
+                    <li><strong>Tab 1:</strong> "Ensemble Weather Forecasting: How Meteorologists Predict Hurricanes They Can't Actually Predict"</li>
+                    <li><strong>Tab 2:</strong> "Environmental Studies Major Career Outcomes: Salary Data and Job Projections"</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>The breakthrough insight:</strong> If Tim Palmer can't predict weather more than 10 days out but still makes forecasts that save thousands of lives... what does that mean for planning a career 10 years out?</p>
+            </div>
+
+            <h3>The False Choice</h3>
+            <p>Sam has been paralyzed between two apparent career paths:</p>
+
+            <div class="comparison-grid">
+                <div class="card" style="border-top-color: #4caf50;">
+                    <h4>🌱 Environmental Science Track</h4>
+                    <p><strong>Pros:</strong> Matches values, meaningful work, addresses urgent challenges</p>
+                    <p><strong>Cons:</strong> Financially precarious, uncertain career prospects, "unrealistic"</p>
+                    <p><strong>Everyone says:</strong> "Follow your passion but be prepared to struggle"</p>
+                </div>
+
+                <div class="card" style="border-top-color: #2196f3;">
+                    <h4>💼 Business/Economics Track</h4>
+                    <p><strong>Pros:</strong> Financial security, clear career path, "practical"</p>
+                    <p><strong>Cons:</strong> Feels like betraying environmental values, soul-crushing, complicit in harm</p>
+                    <p><strong>Everyone says:</strong> "Be realistic, you need to make a living"</p>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <h3>💡 The Paradigm Shift</h3>
+                <p>Reading about Palmer's ensemble forecasting and Farmer's complexity economics, Sam realizes:</p>
+                <ul>
+                    <li><strong>Palmer:</strong> Navigates radical atmospheric uncertainty by running multiple scenarios (ensembles) and building capabilities that work across different futures</li>
+                    <li><strong>Farmer:</strong> Models economic complexity by embracing heterogeneity (your unique combination) rather than assuming you're "average student"</li>
+                    <li><strong>Both:</strong> Make high-stakes decisions when prediction is impossible but action is necessary</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Revolutionary insight:</strong> Maybe career planning isn't about choosing between values and pragmatism. Maybe it's about learning how rigorous scientists navigate irreducible uncertainty.</p>
+            </div>
+
+            <h3>What This Chapter Teaches</h3>
+
+            <div class="capability-list">
+                <div class="capability-item">
+                    <strong>🌪️ Ensemble Thinking</strong>
+                    <p>Build capabilities valuable across multiple future scenarios instead of betting on one</p>
+                </div>
+                <div class="capability-item">
+                    <strong>🔬 Agent-Based Modeling</strong>
+                    <p>Leverage your unique heterogeneity instead of following "average" paths</p>
+                </div>
+                <div class="capability-item">
+                    <strong>🌳 Embodied Integration</strong>
+                    <p>Ground technical sophistication in community connection and authentic values</p>
+                </div>
+                <div class="capability-item">
+                    <strong>🛡️ Capture Defense</strong>
+                    <p>Recognize when integration language gets weaponized for greenwashing</p>
+                </div>
+                <div class="capability-item">
+                    <strong>📊 Reality Testing</strong>
+                    <p>Build conviction through evidence, not ideology or others' opinions</p>
+                </div>
+                <div class="capability-item">
+                    <strong>🔄 Adaptive Strategy</strong>
+                    <p>Update beliefs and adjust course as uncertainty resolves</p>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <h3>The Bootstrap Foundation</h3>
+                <p><strong>Deep insight:</strong> The fact that you're asking "How should I integrate environmental values with economic necessity while navigating radical uncertainty?" demonstrates something profound.</p>
+                <p>You already possess the <strong>temporal coherence capabilities</strong> that ground environmental ethics:</p>
+                <ul>
+                    <li>Thinking across multiple time scales (immediate vs. long-term)</li>
+                    <li>Recognizing system complexity (environmental-economic interactions)</li>
+                    <li>Holding competing values without false either/or thinking</li>
+                    <li>Navigating uncertainty rather than demanding impossible certainty</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Revolutionary claim:</strong> Individual temporal coherence and collective environmental-economic coordination are <em>informationally linked</em>. Your authentic development contributes to systemic transformation capacity.</p>
+            </div>
+        </section>
+
+        <!-- Palmer Section -->
+        <section id="palmer" class="section">
+            <h2>🌪️ Palmer's Ensemble Thinking: Navigating Irreducible Uncertainty</h2>
+
+            <h3>How Hurricane Forecasting Reveals Life Planning Strategy</h3>
+
+            <div class="method-box">
+                <h4>The Traditional Approach (Failed)</h4>
+                <ol>
+                    <li>Measure current atmospheric conditions as accurately as possible</li>
+                    <li>Run ONE forecast simulation forward in time</li>
+                    <li>Report single predicted outcome: <strong>"Hurricane will hit Miami at 8 PM Thursday"</strong></li>
+                    <li>When prediction fails (tiny errors explode exponentially due to chaos), lose credibility</li>
+                </ol>
+                <p style="margin-top: 1rem; color: #c62828;"><strong>Why it fails:</strong> Chaotic systems have sensitive dependence on initial conditions. Tiny measurement uncertainties grow exponentially. Precise long-term prediction is fundamentally impossible.</p>
+            </div>
+
+            <div class="method-box">
+                <h4>Palmer's Ensemble Approach (Saves Lives)</h4>
+                <ol>
+                    <li>Measure current conditions with <em>known uncertainty ranges</em></li>
+                    <li>Run <strong>50+ simulations</strong> with slightly different starting conditions within measurement uncertainty</li>
+                    <li>Generate <strong>probability distribution</strong>: "60% chance hurricane hits within 50 miles of Miami between 6-10 PM Thursday"</li>
+                    <li>Update probabilities as new data arrives and uncertainty narrows</li>
+                    <li>Decision-makers get <strong>honest uncertainty assessment</strong> for evacuation planning</li>
+                </ol>
+                <p style="margin-top: 1rem; color: #2e7d32;"><strong>Why it saves lives:</strong> Emergency managers can't know exactly where hurricane will hit, but they CAN make better decisions with honest probabilities than with false precision. Earlier, more targeted evacuations reduce deaths by orders of magnitude.</p>
+            </div>
+
+            <div class="insight-box">
+                <h3>Palmer's Ethical Commitment</h3>
+                <p>The method isn't just technically superior—it's <strong>ethically necessary</strong>:</p>
+                <ul>
+                    <li><strong>False certainty kills people</strong> (delayed evacuations, misplaced confidence)</li>
+                    <li><strong>Total ignorance paralyzes response</strong> ("We don't know anything" prevents action)</li>
+                    <li><strong>Quantified uncertainty enables effective action</strong> under irreducible unknowability</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Conviction depth: 0.95</strong> — Based on 40+ years of daily forecast verification in high-stakes situations where lives depend on getting it right.</p>
+            </div>
+
+            <h3>From Weather Uncertainty to Career Uncertainty</h3>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dimension</th>
+                            <th>Palmer's Challenge</th>
+                            <th>Sam's Challenge</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>System Type</strong></td>
+                            <td>Chaotic atmospheric system with sensitive dependence on initial conditions</td>
+                            <td>Complex environmental-economic transformation with unpredictable dynamics</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Uncertainty</strong></td>
+                            <td>Irreducible beyond ~10 day horizon</td>
+                            <td>Career outcomes 10 years out fundamentally uncertain</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Stakes</strong></td>
+                            <td>Life/death decisions (evacuations)</td>
+                            <td>Life trajectory decisions (fulfillment, impact, survival)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Communication</strong></td>
+                            <td>Must explain uncertainty to non-technical emergency managers</td>
+                            <td>Must explain choices to family, advisors, future employers</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Need</strong></td>
+                            <td>Actionable guidance despite unpredictability</td>
+                            <td>Actionable strategy despite uncertainty</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="insight-box">
+                <h3>The Ensemble Translation</h3>
+                <p>Instead of asking <strong>"Which career path is right?"</strong> (single forecast), ask:</p>
+                <ol>
+                    <li>What are the major environmental-economic <strong>scenarios</strong> that could unfold?</li>
+                    <li>What <strong>capabilities</strong> create value across multiple scenarios?</li>
+                    <li>How can I build <strong>adaptive capacity</strong> rather than optimizing for one future?</li>
+                    <li>What <strong>early signals</strong> would tell me which scenario is emerging?</li>
+                    <li>How do I <strong>update my strategy</strong> as uncertainty resolves?</li>
+                </ol>
+            </div>
+
+            <h3>Palmer's Own Career as Model</h3>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>1980s-2000s: Weather Forecasting</h4>
+                    <p><strong>Environmental:</strong> Better forecasts → hurricane warnings → lives saved</p>
+                    <p><strong>Economic:</strong> Operational forecasting → commercial applications → funded research</p>
+                    <p><strong>Integration:</strong> Humanitarian impact AND scientific innovation AND career sustainability</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>2000s-2010s: Climate Projection</h4>
+                    <p><strong>Environmental:</strong> Climate adaptation planning → reduced suffering</p>
+                    <p><strong>Economic:</strong> Economic policy → infrastructure investment → adaptation costs</p>
+                    <p><strong>Integration:</strong> Science informing trillion-dollar decisions while maintaining uncertainty honesty</p>
+                </div>
+                <div class="timeline-item">
+                    <h4>2010s-Present: Quantum Foundations</h4>
+                    <p><strong>Environmental:</strong> Climate modeling using quantum computing</p>
+                    <p><strong>Economic:</strong> New technology with commercial applications</p>
+                    <p><strong>Integration:</strong> Fundamental physics → practical climate tools → economic opportunities</p>
+                </div>
+            </div>
+
+            <p><strong>Palmer's lesson:</strong> You don't have to choose between environmental values and economic viability. Build capabilities that serve both dimensions, and maintain flexibility to adapt as scenarios unfold.</p>
+        </section>
+
+        <!-- Farmer Section -->
+        <section id="farmer" class="section">
+            <h2>🔬 Farmer's Agent-Based Modeling: Integration Through Heterogeneity</h2>
+
+            <h3>How Complexity Economics Reveals Environmental-Economic Coordination</h3>
+
+            <div class="comparison-grid">
+                <div class="card" style="border-top-color: #c62828;">
+                    <h4>❌ Traditional Economics (Failed)</h4>
+                    <p><strong>Assumptions:</strong></p>
+                    <ul>
+                        <li>Rational agents optimizing under known constraints</li>
+                        <li>Economy reaches equilibrium (supply = demand)</li>
+                        <li>Representative agent (everyone acts like average)</li>
+                        <li>Predict based on equilibrium conditions</li>
+                    </ul>
+                    <p style="margin-top: 1rem;"><strong>Problem:</strong> Completely failed to predict 2008 financial crisis, COVID disruption, climate-economy feedbacks</p>
+                </div>
+
+                <div class="card" style="border-top-color: #2e7d32;">
+                    <h4>✅ Farmer's Approach (Works)</h4>
+                    <p><strong>Method:</strong></p>
+                    <ul>
+                        <li>Model <strong>heterogeneous agents</strong> with different strategies, beliefs, resources</li>
+                        <li>Simulate <strong>out-of-equilibrium dynamics</strong> with feedback loops</li>
+                        <li>Let diverse agent interactions create emergent macro patterns</li>
+                        <li>Test predictions against real-world outcomes</li>
+                    </ul>
+                    <p style="margin-top: 1rem;"><strong>Success:</strong> Predicted financial instability patterns, COVID dynamics, captured emerging behaviors traditional models miss</p>
+                </div>
+            </div>
+
+            <h3>Why This Matters for Environmental-Economic Integration</h3>
+
+            <div class="method-box">
+                <h4>Traditional Models Say</h4>
+                <p><strong>"Environmental protection costs economic growth—there's a trade-off"</strong></p>
+                <p>Based on: Equilibrium assumption where environmental constraints reduce optimal output</p>
+                <p><strong>Misses:</strong> Innovation, adaptation, system reorganization, new opportunities</p>
+            </div>
+
+            <div class="method-box">
+                <h4>Farmer's Models Show</h4>
+                <p><strong>"Environmental constraints create economic reorganization with winners, losers, and new opportunities"</strong></p>
+                <p>Captures: Heterogeneity (some firms adapt, others fail), feedback loops (early adopters create learning), emergence (new industries appear)</p>
+                <p><strong>Reveals:</strong> Integration opportunities invisible to equilibrium thinking</p>
+            </div>
+
+            <h3>COVID Economics: Proof of Concept</h3>
+
+            <div class="story-box">
+                <h3>Spring 2020 Challenge</h3>
+                <p><strong>Problem:</strong> UK government needs economic forecasts to guide COVID policy</p>
+                <p><strong>Traditional models:</strong> Completely inadequate for unprecedented disruption. Equilibrium assumptions meaningless when economy shut down.</p>
+                <p><strong>Farmer's ABM approach:</strong></p>
+                <ul>
+                    <li>Modeled diverse agents (different sectors, worker types, firm sizes, regional variations)</li>
+                    <li>Simulated interactions (supply chain disruptions, spending changes, policy interventions)</li>
+                    <li>Captured feedback (unemployment → spending drops → business failures → more unemployment)</li>
+                    <li>Tested policies (furlough schemes, business support, sector-specific interventions)</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Results:</strong> ABM forecasts outperformed traditional models in real-time policy advice. Better captured heterogeneous impacts and policy effects.</p>
+                <p><strong>Conviction strengthening:</strong> Farmer's conviction that ABMs outperform equilibrium models increased from 0.90 → 0.95 through high-stakes reality testing.</p>
+            </div>
+
+            <h3>Career Planning as Agent-Based Modeling</h3>
+
+            <div class="warning-box">
+                <h3>Traditional Career Advice (Representative Agent Error)</h3>
+                <ul>
+                    <li>"Average environmental science major earns $X"</li>
+                    <li>"Environmental jobs growing at Y% annually"</li>
+                    <li>"Business majors earn Z% more"</li>
+                </ul>
+                <p><strong>Assumes:</strong> Everyone like average, static job market, equilibrium conditions</p>
+                <p><strong>Problems:</strong> You aren't average, market rapidly evolving, interactions matter, new roles emerging</p>
+            </div>
+
+            <div class="insight-box">
+                <h3>Agent-Based Approach to Your Career</h3>
+                <p><strong>Heterogeneity:</strong> You have specific combination of environmental passion + economic literacy + systems thinking + adaptability</p>
+                <p><strong>Out-of-equilibrium dynamics:</strong> Environmental-economic integration field emerging rapidly</p>
+                <p><strong>Interactions:</strong> Your unique combination creates opportunities at intersections</p>
+                <p><strong>Emergence:</strong> New roles (climate risk analyst, ESG specialist, circular economy designer) appearing as system reorganizes</p>
+                
+                <p style="margin-top: 1.5rem;"><strong>Strategic shift:</strong></p>
+                <p>From: <em>"What's the safe career path for average environmental studies major?"</em></p>
+                <p>To: <em>"How can my specific capabilities create value as environmental-economic systems reorganize?"</em></p>
+            </div>
+
+            <h3>Farmer's Dual Institutional Strategy</h3>
+
+            <div class="comparison-grid">
+                <div class="card farmer">
+                    <h4>🌄 Santa Fe Institute</h4>
+                    <p><strong>Role:</strong> Innovation base</p>
+                    <ul>
+                        <li>Interdisciplinary complexity science community</li>
+                        <li>Freedom for heterodox research</li>
+                        <li>Methodological innovation without constraints</li>
+                        <li>Network of like-minded researchers</li>
+                    </ul>
+                </div>
+
+                <div class="card farmer">
+                    <h4>🏛️ Oxford Martin School</h4>
+                    <p><strong>Role:</strong> Establishment platform</p>
+                    <ul>
+                        <li>Elite university prestige and resources</li>
+                        <li>Policy network access (UK government, EU)</li>
+                        <li>Graduate student training capacity</li>
+                        <li>Legitimacy for complexity approaches</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p style="margin-top: 1.5rem;"><strong>Why both matter:</strong> Santa Fe provides intellectual home and freedom; Oxford provides resources and policy impact capacity. Together: Innovation + Implementation.</p>
+
+            <div class="insight-box">
+                <h3>Application to Your Career</h3>
+                <p>Don't choose between:</p>
+                <ul>
+                    <li>Pure environmental mission work (NGO, activism) vs.</li>
+                    <li>Pragmatic economic positioning (corporate, finance)</li>
+                </ul>
+                <p><strong>Build BOTH:</strong></p>
+                <ul>
+                    <li>Authentic environmental-economic values and community connections</li>
+                    <li>Professional credibility and institutional access</li>
+                    <li>Mission AND effectiveness, not mission OR effectiveness</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Maathai Section -->
+        <section id="maathai" class="section">
+            <h2>🌳 Maathai's Historical Validation: Integration Before Formalization</h2>
+
+            <h3>Why Technical Methods Need Human-Scale Proof</h3>
+
+            <p>Palmer and Farmer provide sophisticated methods for navigating complexity. But do these technical approaches actually work for human-scale environmental-economic integration?</p>
+
+            <p><strong>Enter Wangari Maathai:</strong> Her life and work prove that environmental-economic integration works at the scale of communities, national politics, and individual life planning—and she achieved this <em>before</em> complexity science formalized the methods.</p>
+
+            <h3>Maathai as Intuitive Ensemble Thinker</h3>
+
+            <div class="insight-box">
+                <h4>Her Implicit Ensemble Approach</h4>
+                <p>Maathai didn't run one "best" program. She initiated multiple overlapping strategies:</p>
+                <ul>
+                    <li><strong>Green Belt Movement:</strong> Tree planting for environmental restoration</li>
+                    <li><strong>Women's economic empowerment:</strong> Income from tree nurseries and planting</li>
+                    <li><strong>Democratic activism:</strong> Environmental rights as human rights</li>
+                    <li><strong>Cultural revival:</strong> Reconnecting traditional environmental knowledge</li>
+                    <li><strong>International advocacy:</strong> Global environmental network building</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Why this is ensemble thinking:</strong></p>
+                <ul>
+                    <li>Didn't optimize for single outcome (environmental OR economic OR political)</li>
+                    <li>Built capabilities creating value across multiple scenario developments</li>
+                    <li>Maintained flexibility to emphasize different strategies as conditions changed</li>
+                    <li>Each strategy provided feedback and learning for others</li>
+                </ul>
+            </div>
+
+            <p><strong>Palmer parallel:</strong> Just as Palmer doesn't run one "best" hurricane forecast but an ensemble of possibilities, Maathai didn't pursue one "best" environmental strategy but a portfolio of mutually reinforcing approaches.</p>
+
+            <h3>Maathai as Intuitive Agent-Based Modeler</h3>
+
+            <div class="method-box">
+                <h4>Her Implicit ABM Approach</h4>
+                <p>Understood systems emerge from heterogeneous agents, not representative averages:</p>
+                <ul>
+                    <li><strong>Recognized diversity:</strong> Different communities, different women, different knowledge systems</li>
+                    <li><strong>Enabled local agency:</strong> Communities designed own tree planting programs</li>
+                    <li><strong>Facilitated interaction:</strong> Networks formed between communities sharing knowledge</li>
+                    <li><strong>Observed emergence:</strong> National movement emerged from local initiatives, not top-down control</li>
+                </ul>
+            </div>
+
+            <p><strong>Farmer parallel:</strong> Just as Farmer models heterogeneous economic agents creating emergent market patterns, Maathai enabled heterogeneous communities to create emergent environmental-economic-political transformation.</p>
+
+            <h3>Multi-System Embedding</h3>
+
+            <div class="comparison-grid">
+                <div class="card maathai">
+                    <h4>Systems Maathai Authentically Participated In</h4>
+                    <ul>
+                        <li>Traditional Kikuyu environmental knowledge and women's roles</li>
+                        <li>Western scientific education and research methods</li>
+                        <li>Kenyan political activism and democracy building</li>
+                        <li>Global environmental movement and international networks</li>
+                        <li>Women's rights advocacy and empowerment</li>
+                    </ul>
+                </div>
+
+                <div class="card maathai">
+                    <h4>Integration Mechanism</h4>
+                    <p><strong>Not choosing between systems but participating authentically in all:</strong></p>
+                    <ul>
+                        <li>Used scientific credibility to legitimize traditional knowledge</li>
+                        <li>Used community organizing to implement environmental science</li>
+                        <li>Used women's empowerment to enable environmental action</li>
+                        <li>Used environmental work to advance democracy</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <h3>Your Parallel Situation</h3>
+                <p><strong>Systems you're embedded in:</strong></p>
+                <ul>
+                    <li>Environmental science education</li>
+                    <li>Economic/business literacy</li>
+                    <li>Community/social justice values</li>
+                    <li>Technical/data skills</li>
+                    <li>Career/financial needs</li>
+                </ul>
+                
+                <p style="margin-top: 1rem;"><strong>Integration opportunity:</strong> Don't choose between these—find ways to participate authentically in all:</p>
+                <ul>
+                    <li>Environmental knowledge informs business strategy</li>
+                    <li>Economic literacy makes environmental work sustainable</li>
+                    <li>Social justice values guide technical implementation</li>
+                    <li>Career success provides resources for community contribution</li>
+                </ul>
+            </div>
+
+            <h3>Conviction Formation Through Reality Testing</h3>
+
+            <div class="method-box">
+                <h4>Maathai's Highest Conviction</h4>
+                <p><strong>Belief:</strong> Environmental restoration, social justice, and economic development enhance each other rather than competing—when properly coordinated through community-based systems.</p>
+                
+                <p style="margin-top: 1rem;"><strong>How formed:</strong></p>
+                <ol>
+                    <li>Initial hypothesis: Tree planting could address multiple challenges</li>
+                    <li>Small-scale testing: Early projects with immediate feedback</li>
+                    <li>Iteration and refinement: Learning what worked, what failed</li>
+                    <li>Scaling success: Expanding programs demonstrating multi-dimensional value</li>
+                    <li>Institutional recognition: Nobel Prize validated integrated approach</li>
+                    <li>Empirical foundation: Millions of trees planted, thousands of women empowered, democracy strengthened</li>
+                </ol>
+                
+                <p style="margin-top: 1rem;"><strong>Conviction depth justification:</strong> Not theoretical preference but 30+ years of reality testing in high-stakes political and environmental context where failures were immediately visible and consequences severe.</p>
+            </div>
+
+            <h3>What Maathai Adds to Palmer and Farmer</h3>
+
+            <div class="comparison-grid">
+                <div class="card palmer">
+                    <h4>Palmer Provides</h4>
+                    <p>Methods for navigating irreducible uncertainty through ensemble thinking</p>
+                </div>
+                <div class="card farmer">
+                    <h4>Farmer Provides</h4>
+                    <p>Methods for understanding system dynamics through complexity modeling</p>
+                </div>
+                <div class="card maathai">
+                    <h4>Maathai Provides</h4>
+                    <p>Proof that integration works at human scale with political, cultural, and personal dimensions</p>
+                </div>
+            </div>
+
+            <div class="insight-box">
+                <h3>The Synthesis You Need</h3>
+                <p><strong>Combine:</strong></p>
+                <ul>
+                    <li>Palmer and Farmer's sophisticated methods (ensemble forecasting, agent-based thinking)</li>
+                    <li>Maathai's embodied integration practice (community grounding, democratic accountability, cultural authenticity)</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Result:</strong> Technical sophistication informed by values and community connection. Methods that serve both analytical rigor and authentic impact.</p>
+            </div>
+        </section>
+
+        <!-- Architecture Section -->
+        <section id="architecture" class="section">
+            <h2>🏗️ Building Your Environmental-Economic Integration Architecture</h2>
+
+            <h3>From Theory to Practice: Strategic Design</h3>
+
+            <div class="insight-box">
+                <h3>Sam's Strategic Redesign</h3>
+                
+                <div class="comparison-grid">
+                    <div class="card" style="border-top-color: #c62828;">
+                        <h4>❌ Old Approach (Either/Or)</h4>
+                        <ul>
+                            <li>Choose environmental science OR business/economics</li>
+                            <li>Accept lower salary to maintain environmental values</li>
+                            <li>Plan for single "best" career path</li>
+                            <li>Optimize for current job market conditions</li>
+                            <li>Build expertise in one domain</li>
+                        </ul>
+                    </div>
+
+                    <div class="card" style="border-top-color: #2e7d32;">
+                        <h4>✅ New Approach (Integration)</h4>
+                        <ul>
+                            <li>Develop capabilities integrating environmental AND economic understanding</li>
+                            <li>Design career creating value across both dimensions</li>
+                            <li>Build portfolio valuable across multiple scenarios</li>
+                            <li>Prepare for rapidly evolving landscape</li>
+                            <li>Cultivate cross-domain coordination abilities</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Universal Constructor Capabilities</h3>
+
+            <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">These capabilities create value across <strong>ALL</strong> environmental-economic scenarios:</p>
+
+            <div class="capability-list">
+                <div class="capability-item">
+                    <strong>1. Systems Analysis</strong>
+                    <ul style="margin-top: 0.5rem;">
+                        <li>Understanding environmental-economic interactions and feedback loops</li>
+                        <li>Modeling complex dynamics (not assuming equilibrium)</li>
+                        <li>Recognizing emergence and non-linear effects</li>
+                        <li>Anticipating unintended consequences</li>
+                    </ul>
+                </div>
+
+                <div class="capability-item">
+                    <strong>2. Uncertainty Navigation</strong>
+                    <ul style="margin-top: 0.5rem;">
+                        <li>Making effective decisions with incomplete information</li>
+                        <li>Quantifying confidence in different projections</li>
+                        <li>Updating beliefs as evidence accumulates</li>
+                        <li>Maintaining strategic direction through changing conditions</li>
+                    </ul>
+                </div>
+
+                <div class="capability-item">
+                    <strong>3. Stakeholder Coordination</strong>
+                    <ul style="margin-top: 0.5rem;">
+                        <li>Building cooperation across different interests and values</li>
+                        <li>Translating between environmental science, business language, policy frameworks</li>
+                        <li>Managing conflicts between short and long-term goals</li>
+                        <li>Facilitating collective action under uncertainty</li>
+                    </ul>
+                </div>
+
+                <div class="capability-item">
+                    <strong>4. Integration Design</strong>
+                    <ul style="margin-top: 0.5rem;">
+                        <li>Creating solutions serving environmental, economic, social goals simultaneously</li>
+                        <li>Finding genuine synergies rather than accepting false trade-offs</li>
+                        <li>Designing for multiple scales (individual, organizational, systemic)</li>
+                        <li>Building adaptive capacity rather than rigid optimization</li>
+                    </ul>
+                </div>
+
+                <div class="capability-item">
+                    <strong>5. Adaptive Learning</strong>
+                    <ul style="margin-top: 0.5rem;">
+                        <li>Rapidly acquiring new knowledge as challenges evolve</li>
+                        <li>Learning from failures and adjusting strategy</li>
+                        <li>Staying current with fast-moving fields</li>
+                        <li>Synthesizing insights across disciplines</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>Portfolio Strategy Timeline</h3>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>Years 1-2: Foundation Building</h4>
+                    <p><strong>Academic Integration:</strong></p>
+                    <ul>
+                        <li>Major: Environmental Science with Economics minor (or double major)</li>
+                        <li>Technical skills: Data analysis, GIS, systems modeling</li>
+                        <li>Breadth: Understanding both natural systems and economic systems</li>
+                    </ul>
+                    <p><strong>Experiential Learning:</strong></p>
+                    <ul>
+                        <li>Summer internship: Sustainable business or environmental consulting</li>
+                        <li>Research project: Environmental-economic integration topic</li>
+                        <li>Volunteer: Community environmental work for grounded perspective</li>
+                        <li>Network: Connect with professionals doing integration work</li>
+                    </ul>
+                    <p><strong>Portfolio Principle (Palmer-inspired):</strong> Don't optimize for one path; build universal capabilities across scenarios.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>Years 3-4: Integration Deepening</h4>
+                    <p><strong>Advanced Coursework:</strong></p>
+                    <ul>
+                        <li>Environmental economics and policy</li>
+                        <li>Corporate sustainability and ESG</li>
+                        <li>Climate science and adaptation planning</li>
+                        <li>Complexity science or systems thinking</li>
+                    </ul>
+                    <p><strong>Professional Experience:</strong></p>
+                    <ul>
+                        <li>Internship with organization doing cutting-edge integration (B-corp, climate tech, impact investing)</li>
+                        <li>Capstone project demonstrating environmental-economic integration</li>
+                        <li>Leadership in student environmental-economic initiative</li>
+                    </ul>
+                    <p><strong>Portfolio Principle (Farmer-inspired):</strong> Understand heterogeneous landscape; position at intersections where emergence creates opportunities.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>Years 5-8: Specialization and Demonstration</h4>
+                    <p><strong>Professional Positioning:</strong></p>
+                    <ul>
+                        <li>Role demanding both environmental and economic expertise</li>
+                        <li>Organization where integration creates measurable value</li>
+                        <li>Track record of successful environmental-economic projects</li>
+                        <li>Growing reputation as integration specialist</li>
+                    </ul>
+                    <p><strong>Possible Paths (scenario-dependent):</strong></p>
+                    <ul>
+                        <li>Climate risk analyst at financial institution</li>
+                        <li>Sustainability strategy consultant</li>
+                        <li>Environmental data scientist for tech company</li>
+                        <li>Policy analyst for environmental economics</li>
+                        <li>Clean technology business development</li>
+                        <li>Circular economy system designer</li>
+                    </ul>
+                    <p><strong>Portfolio Principle (Maathai-inspired):</strong> Choose roles that authentically integrate values with practical effectiveness. Build community connections alongside professional advancement.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>Years 9+: Innovation and Systems Impact</h4>
+                    <p><strong>Strategic Options (scenario-dependent):</strong></p>
+                    <ul>
+                        <li>Leading environmental-economic integration in established organization</li>
+                        <li>Launching venture addressing environmental-economic challenges</li>
+                        <li>Policy leadership shaping environmental-economic frameworks</li>
+                        <li>Research/teaching training next generation of integrators</li>
+                        <li>Network orchestration connecting diverse stakeholders</li>
+                    </ul>
+                    <p><strong>Meta-Strategy:</strong> Goal isn't to predict which path is "best" (impossible). Goal is to build capabilities creating options as scenarios unfold.</p>
+                </div>
+            </div>
+
+            <h3>Reality Testing Protocol</h3>
+
+            <div class="method-box">
+                <h4>Quarterly Check-ins (Palmer-inspired)</h4>
+                <ul>
+                    <li><strong>Capability Development:</strong> Am I actually developing systems thinking, uncertainty navigation, coordination, integration, adaptive learning? Evidence?</li>
+                    <li><strong>Scenario Updates:</strong> Which environmental-economic scenarios showing stronger/weaker signals? Adjust emphasis?</li>
+                    <li><strong>Integration Effectiveness:</strong> Are environmental and economic activities reinforcing each other? Where are trade-offs vs. synergies?</li>
+                    <li><strong>Network Value:</strong> Which relationships creating opportunities? What gaps exist?</li>
+                </ul>
+            </div>
+
+            <div class="method-box">
+                <h4>Annual Strategic Review (Farmer-inspired)</h4>
+                <ul>
+                    <li><strong>Heterogeneity Check:</strong> Is my unique combination becoming more/less valuable? How is landscape evolving?</li>
+                    <li><strong>Interaction Effects:</strong> Which capability combinations creating unexpected value? What network interactions generating opportunities?</li>
+                    <li><strong>Emergence Recognition:</strong> What new roles/organizations/opportunities appearing? Position for emerging possibilities?</li>
+                    <li><strong>Reality Grounding (Maathai):</strong> Maintaining authentic connection to environmental and social justice values? Creating actual community value?</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Capture Section -->
+        <section id="capture" class="section">
+            <h2>🛡️ Defending Your Integration from Capture</h2>
+
+            <h3>The Corporate Greenwashing Trap</h3>
+
+            <div class="warning-box">
+                <h3>⚠️ Typical Capture Scenario</h3>
+                <p><strong>Example:</strong> Sam's environmental studies program announces partnership with major oil company for "Sustainable Energy Innovation Challenge." Students compete to develop "market-based solutions to energy transition challenges." Winning teams get internships and potential jobs.</p>
+                
+                <p style="margin-top: 1rem;"><strong>The sophisticated manipulation:</strong></p>
+                <ul>
+                    <li>Uses integration language: "Environmental AND economic" sounds like Sam's framework</li>
+                    <li>Applies complexity methods: Uses "scenario planning" and "systems thinking" terminology</li>
+                    <li>Promises real impact: "Work on actual business challenges with real resources"</li>
+                    <li>Provides credentials: Prestigious company name on resume</li>
+                    <li>Offers financial security: Paid internship, potential job, career path</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>What's actually happening:</strong></p>
+                <ul>
+                    <li>Solutions must accept continued fossil fuel extraction as given</li>
+                    <li>"Transition" means gradual decline over decades while maximizing extraction</li>
+                    <li>"Market-based" excludes policy solutions threatening profit</li>
+                    <li>Student energy channeled into making harmful system slightly more efficient</li>
+                    <li>Integration framework captured to legitimize continued destruction</li>
+                </ul>
+            </div>
+
+            <h3>Recognition Patterns: Identifying Captured Integration</h3>
+
+            <div class="method-box">
+                <h4>Red Flags to Spot</h4>
+                
+                <p><strong>1. Solution Scope Limitation:</strong></p>
+                <ul>
+                    <li>Are systemic alternatives (public energy ownership, rapid fossil fuel phase-out, degrowth) automatically excluded as "unrealistic"?</li>
+                    <li>Do all solutions assume continued corporate control of energy systems?</li>
+                    <li>Are individual choices and technology fixes emphasized over structural change?</li>
+                </ul>
+
+                <p><strong>2. Timeline Manipulation:</strong></p>
+                <ul>
+                    <li>Are urgent deadlines used to justify "pragmatic" incremental solutions?</li>
+                    <li>Do "transition timelines" extend conveniently beyond accountability horizons?</li>
+                    <li>Is realistic assessment based on corporate planning cycles or climate science?</li>
+                </ul>
+
+                <p><strong>3. Stakeholder Exclusion:</strong></p>
+                <ul>
+                    <li>Which voices are centered? (Corporate executives vs. frontline communities)</li>
+                    <li>Who controls project framing and evaluation criteria?</li>
+                    <li>Are affected communities included in meaningful decision-making?</li>
+                </ul>
+
+                <p><strong>4. Integration Authenticity:</strong></p>
+                <ul>
+                    <li>Does "environmental-economic integration" mean finding profit in environmental destruction or finding genuine alternatives?</li>
+                    <li>Are environmental and economic goals truly balanced or is one clearly subordinate?</li>
+                    <li>Who benefits from proposed solutions? (Shareholders vs. communities)</li>
+                </ul>
+
+                <p><strong>5. Capability Development Direction:</strong></p>
+                <ul>
+                    <li>Are you developing coordination abilities that serve corporate interests or community power?</li>
+                    <li>Does experience build independence or create dependence on corporate employers?</li>
+                    <li>Are you learning to work with affected communities or primarily corporate/government elites?</li>
+                </ul>
+            </div>
+
+            <h3>Defensive Integration Strategy</h3>
+
+            <div class="insight-box">
+                <h4>Before Accepting Any Opportunity, Ask:</h4>
+                
+                <p><strong>Power Analysis:</strong></p>
+                <ul>
+                    <li>Who controls resources, decisions, and outcomes?</li>
+                    <li>Does project redistribute or concentrate power?</li>
+                    <li>What systems would need to change for genuine sustainability?</li>
+                </ul>
+
+                <p><strong>Stakeholder Assessment:</strong></p>
+                <ul>
+                    <li>Who's most affected by environmental issues in this domain?</li>
+                    <li>Are they involved in designing solutions?</li>
+                    <li>Would they consider this "integration" or "capture"?</li>
+                </ul>
+
+                <p><strong>Alternative Comparison:</strong></p>
+                <ul>
+                    <li>What would more radical integration look like?</li>
+                    <li>Why is this particular framing chosen?</li>
+                    <li>What's excluded and why?</li>
+                </ul>
+
+                <p><strong>Career Architecture Impact:</strong></p>
+                <ul>
+                    <li>Does this build capabilities for genuine integration or train me for system maintenance?</li>
+                    <li>Does it expand or constrain future options?</li>
+                    <li>Am I developing coordination abilities that serve collective transformation or corporate management?</li>
+                </ul>
+            </div>
+
+            <h3>Building Alternative Integration Infrastructure</h3>
+
+            <div class="comparison-grid">
+                <div class="card">
+                    <h4>1. Dual Capability Development</h4>
+                    <ul>
+                        <li>Mainstream credentials for access (environmental science + business degree)</li>
+                        <li>Radical analysis for clarity (understanding power structures)</li>
+                        <li>Can "code-switch" but maintains authentic values</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>2. Independent Resource Base</h4>
+                    <ul>
+                        <li>Scholarships reduce corporate funding dependence</li>
+                        <li>Side projects provide economic buffer</li>
+                        <li>Skills transfer across sectors maintain independence</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>3. Solidarity Network</h4>
+                    <ul>
+                        <li>Relationships with genuine integration practitioners</li>
+                        <li>Connections to frontline environmental justice communities</li>
+                        <li>Peer network committed to authentic transformation</li>
+                        <li>Mentors who've maintained integrity</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>4. Reality Testing Against Community Impact</h4>
+                    <ul>
+                        <li>Regular check: Is work creating actual value for affected communities?</li>
+                        <li>Evidence: Concrete improvements in environmental and economic outcomes?</li>
+                        <li>Accountability: Willing to have work evaluated by most impacted?</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>5. Exit Strategy Maintenance</h4>
+                    <ul>
+                        <li>Never so dependent on one institution you can't leave</li>
+                        <li>Build portable capabilities and reputation</li>
+                        <li>Maintain network across sectors</li>
+                        <li>Keep learning and adapting</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h3>The Palmer/Farmer/Maathai Integration Test</h3>
+                <p><strong>Ask yourself:</strong> Would Palmer, Farmer, or Maathai consider this work genuine environmental-economic integration or captured greenwashing?</p>
+                <ul>
+                    <li><strong>Palmer's standard:</strong> Honest uncertainty communication, rigorous reality testing, life-saving impact</li>
+                    <li><strong>Farmer's standard:</strong> System transformation commitment, empirical validation, challenging orthodoxy</li>
+                    <li><strong>Maathai's standard:</strong> Community grounding, democratic accountability, multi-dimensional value creation</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Exercises Section -->
+        <section id="exercises" class="section">
+            <h2>🛠️ Interactive Tools & Exercises</h2>
+
+            <div class="interactive-tool">
+                <h3>Tool 1: Career Ensemble Builder</h3>
+                <p>Create your environmental-economic scenario ensemble and identify universal capabilities.</p>
+                
+                <div class="scenario-builder">
+                    <h4>Add Scenarios (aim for 4-5 total, probabilities should sum to 100%)</h4>
+                    
+                    <div id="scenario-inputs">
+                        <div class="scenario-item">
+                            <input type="text" placeholder="Scenario Name (e.g., Rapid Climate Policy)" id="scenario1-name">
+                            <input type="number" placeholder="Probability % (e.g., 30)" id="scenario1-prob" min="0" max="100">
+                            <textarea placeholder="Describe this scenario and career opportunities it creates..." id="scenario1-desc"></textarea>
+                        </div>
+                    </div>
+                    
+                    <button class="btn" onclick="addScenario()">+ Add Another Scenario</button>
+                    <button class="btn btn-secondary" onclick="analyzeScenarios()">Analyze Scenarios</button>
+                </div>
+
+                <div id="scenario-output" class="output-display" style="display: none;">
+                    <h4>Analysis Results:</h4>
+                    <div id="scenario-analysis"></div>
+                </div>
+            </div>
+
+            <div class="interactive-tool">
+                <h3>Tool 2: Agent Heterogeneity Mapper</h3>
+                <p>Map your distinctive characteristics that create unique value (vs. "average student").</p>
+                
+                <div style="margin: 1.5rem 0;">
+                    <h4>Your Unique Agent Characteristics:</h4>
+                    
+                    <label><strong>Capabilities:</strong></label>
+                    <textarea id="capabilities-input" placeholder="What can you do? (technical skills, analytical abilities, communication skills...)"></textarea>
+                    
+                    <label><strong>Knowledge Domains:</strong></label>
+                    <textarea id="knowledge-input" placeholder="What do you understand? (environmental science, economics, specific topics...)"></textarea>
+                    
+                    <label><strong>Network Connections:</strong></label>
+                    <textarea id="network-input" placeholder="Who do you know? (mentors, peers, professionals in different sectors...)"></textarea>
+                    
+                    <label><strong>Values & Motivations:</strong></label>
+                    <textarea id="values-input" placeholder="What drives you? (environmental justice, innovation, community impact...)"></textarea>
+                    
+                    <label><strong>Constraints & Resources:</strong></label>
+                    <textarea id="constraints-input" placeholder="What limits or enables you? (time, finances, location, family obligations...)"></textarea>
+                    
+                    <button class="btn" onclick="analyzeHeterogeneity()">Analyze My Heterogeneity</button>
+                </div>
+
+                <div id="heterogeneity-output" class="output-display" style="display: none;">
+                    <h4>Your Unique Positioning:</h4>
+                    <div id="heterogeneity-analysis"></div>
+                </div>
+            </div>
+
+            <div class="exercise-box">
+                <h4>Exercise 3: Capture Recognition Challenge</h4>
+                <p><strong>Task:</strong> Find 3 examples of corporate "sustainability" initiatives or environmental programs. For each, analyze:</p>
+                <ol>
+                    <li><strong>Scope:</strong> What solutions proposed? What alternatives excluded? Are systemic changes possible?</li>
+                    <li><strong>Stakeholders:</strong> Who benefits most? Are affected communities involved in decision-making?</li>
+                    <li><strong>Timelines:</strong> Do timelines match scientific urgency or extend beyond accountability?</li>
+                    <li><strong>Authenticity:</strong> Is this genuine integration or captured framing?</li>
+                </ol>
+                <p style="margin-top: 1rem;"><strong>Deliverable:</strong> Write brief analysis of each example identifying capture mechanisms and what more radical integration would look like.</p>
+            </div>
+
+            <div class="exercise-box">
+                <h4>Exercise 4: Real-World Integration Testing</h4>
+                <p><strong>Challenge:</strong> Design and execute a small-scale project that tests environmental-economic integration:</p>
+                <ul>
+                    <li>Must serve BOTH environmental and economic goals (not one subordinate)</li>
+                    <li>Should be completable within semester or summer</li>
+                    <li>Must include measurable outcomes for both dimensions</li>
+                    <li>Should connect to actual organizations or communities</li>
+                </ul>
+                <p style="margin-top: 1rem;"><strong>Examples:</strong></p>
+                <ul>
+                    <li>Design circular economy solution for local business</li>
+                    <li>Create environmental impact assessment tool identifying cost savings</li>
+                    <li>Organize climate adaptation planning building economic resilience</li>
+                    <li>Develop sustainable investment strategy for student organization</li>
+                </ul>
+            </div>
+
+            <div class="quiz-section">
+                <h3>Comprehension Quiz</h3>
+
+                <div class="quiz-question">
+                    <p><strong>1. What is ensemble thinking in career planning?</strong></p>
+                    <div class="quiz-option" data-correct="true">Building capabilities valuable across multiple future scenarios rather than optimizing for one predicted path</div>
+                    <div class="quiz-option" data-correct="false">Running multiple job searches simultaneously to maximize options</div>
+                    <div class="quiz-option" data-correct="false">Having backup plans in case your first choice doesn't work out</div>
+                    <div class="quiz-option" data-correct="false">Asking multiple people for career advice</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>2. What does agent-based modeling teach about career planning?</strong></p>
+                    <div class="quiz-option" data-correct="false">Everyone should follow the same proven path to success</div>
+                    <div class="quiz-option" data-correct="true">Your unique heterogeneity creates opportunities at intersections that "average" paths miss</div>
+                    <div class="quiz-option" data-correct="false">Economic models can predict your future career trajectory</div>
+                    <div class="quiz-option" data-correct="false">You should model your career after successful people in your field</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>3. What are universal constructor capabilities?</strong></p>
+                    <div class="quiz-option" data-correct="false">Skills that allow you to build anything</div>
+                    <div class="quiz-option" data-correct="true">Capabilities that create value across all environmental-economic scenarios</div>
+                    <div class="quiz-option" data-correct="false">Construction and engineering skills for environmental projects</div>
+                    <div class="quiz-option" data-correct="false">Generic skills like communication and teamwork</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>4. How did Maathai demonstrate ensemble thinking?</strong></p>
+                    <div class="quiz-option" data-correct="false">She ran multiple organizations simultaneously</div>
+                    <div class="quiz-option" data-correct="true">She initiated multiple overlapping strategies (environmental, economic, political, cultural) creating value across different scenarios</div>
+                    <div class="quiz-option" data-correct="false">She changed her career focus multiple times</div>
+                    <div class="quiz-option" data-correct="false">She taught ensemble forecasting methods</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>5. What is a key sign of captured integration (greenwashing)?</strong></p>
+                    <div class="quiz-option" data-correct="false">Any involvement with corporations</div>
+                    <div class="quiz-option" data-correct="true">Systemic alternatives are automatically excluded; solutions must accept harmful systems as given</div>
+                    <div class="quiz-option" data-correct="false">Using technical language about environmental issues</div>
+                    <div class="quiz-option" data-correct="false">Receiving funding for environmental work</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>6. Why is Farmer's dual institutional strategy (Santa Fe + Oxford) instructive?</strong></p>
+                    <div class="quiz-option" data-correct="true">Shows you can maintain innovation capacity (Santa Fe) while building establishment platform (Oxford) - mission AND effectiveness</div>
+                    <div class="quiz-option" data-correct="false">Proves you need two jobs to make ends meet</div>
+                    <div class="quiz-option" data-correct="false">Demonstrates that you should hedge your bets</div>
+                    <div class="quiz-option" data-correct="false">Shows that academics need multiple affiliations</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>7. How should convictions be formed according to Palmer, Farmer, and Maathai?</strong></p>
+                    <div class="quiz-option" data-correct="false">Based on what experts and authority figures tell you</div>
+                    <div class="quiz-option" data-correct="false">Through pure theoretical analysis</div>
+                    <div class="quiz-option" data-correct="true">Through rigorous reality testing in high-stakes situations with accumulating evidence</div>
+                    <div class="quiz-option" data-correct="false">By choosing values early and never questioning them</div>
+                </div>
+
+                <div class="quiz-question">
+                    <p><strong>8. What is the bootstrap foundation insight?</strong></p>
+                    <div class="quiz-option" data-correct="false">You need to pull yourself up by your bootstraps</div>
+                    <div class="quiz-option" data-correct="true">Individual temporal coherence and collective environmental-economic coordination are informationally linked - your authentic development contributes to systemic capacity</div>
+                    <div class="quiz-option" data-correct="false">You need foundational knowledge before you can do advanced work</div>
+                    <div class="quiz-option" data-correct="false">Self-help strategies are key to career success</div>
+                </div>
+
+                <button class="btn" onclick="checkQuizAnswers()">Check Answers</button>
+                <button class="btn btn-warning" onclick="resetQuiz()">Reset Quiz</button>
+                <div id="quiz-results" style="margin-top: 1rem; font-weight: bold;"></div>
+            </div>
+
+            <div class="exercise-box">
+                <h4>Reflection Questions</h4>
+                <ol>
+                    <li>What environmental-economic scenarios do you think are most likely over the next 10 years? What signals would indicate which scenario is emerging?</li>
+                    <li>What makes you heterogeneous (different from "average environmental studies student")? How can you leverage this distinctiveness?</li>
+                    <li>Which of the five universal constructor capabilities do you currently possess? Which need development? How will you build them?</li>
+                    <li>Have you encountered any "captured integration" opportunities (greenwashing disguised as environmental-economic integration)? How did you recognize them?</li>
+                    <li>What small-scale integration project could you start now to test these ideas and gather evidence?</li>
+                    <li>Who in your network is doing genuine environmental-economic integration work? How can you learn from them?</li>
+                </ol>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>Chapter 10: Environmental Ethics & Complex Systems Coordination</strong></p>
+        <p>Based on "The Great Conversation" Framework</p>
+        <p style="margin-top: 1rem; opacity: 0.9;">Learning from Palmer, Farmer, and Maathai to Navigate Environmental-Economic Uncertainty</p>
+    </footer>
+
+    <script>
+        // Navigation
+        const navButtons = document.querySelectorAll('.nav-btn');
+        const sections = document.querySelectorAll('.section');
+
+        navButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const targetSection = button.dataset.section;
+                
+                navButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+                
+                sections.forEach(section => section.classList.remove('active'));
+                document.getElementById(targetSection).classList.add('active');
+                
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+
+        // Scenario Builder
+        let scenarioCount = 1;
+
+        function addScenario() {
+            scenarioCount++;
+            const scenarioInputs = document.getElementById('scenario-inputs');
+            const newScenario = document.createElement('div');
+            newScenario.className = 'scenario-item';
+            newScenario.innerHTML = `
+                <input type="text" placeholder="Scenario Name" id="scenario${scenarioCount}-name">
+                <input type="number" placeholder="Probability %" id="scenario${scenarioCount}-prob" min="0" max="100">
+                <textarea placeholder="Describe this scenario and opportunities..." id="scenario${scenarioCount}-desc"></textarea>
+            `;
+            scenarioInputs.appendChild(newScenario);
+        }
+
+        function analyzeScenarios() {
+            let scenarios = [];
+            let totalProb = 0;
+            
+            for (let i = 1; i <= scenarioCount; i++) {
+                const name = document.getElementById(`scenario${i}-name`)?.value;
+                const prob = parseFloat(document.getElementById(`scenario${i}-prob`)?.value) || 0;
+                const desc = document.getElementById(`scenario${i}-desc`)?.value;
+                
+                if (name && prob > 0) {
+                    scenarios.push({ name, prob, desc });
+                    totalProb += prob;
+                }
+            }
+
+            const output = document.getElementById('scenario-output');
+            const analysis = document.getElementById('scenario-analysis');
+            
+            if (scenarios.length === 0) {
+                analysis.innerHTML = '<p style="color: #c62828;">Please add at least one scenario with name and probability.</p>';
+                output.style.display = 'block';
+                return;
+            }
+
+            let html = '<div style="margin-bottom: 1.5rem;">';
+            html += `<p><strong>Total Probability: ${totalProb}%</strong> ${totalProb !== 100 ? '<span style="color: #f57c00;">(Should sum to 100%)</span>' : '<span style="color: #2e7d32;">✓</span>'}</p>`;
+            html += '</div>';
+
+            html += '<div style="margin-bottom: 1.5rem;"><h4 style="color: #1976d2;">Your Scenarios:</h4>';
+            scenarios.forEach((s, index) => {
+                html += `<div style="background: #e3f2fd; padding: 1rem; margin: 0.5rem 0; border-radius: 6px;">
+                    <strong>${index + 1}. ${s.name}</strong> (${s.prob}%)
+                    <p style="margin-top: 0.5rem; font-size: 0.95rem;">${s.desc || 'No description provided'}</p>
+                </div>`;
+            });
+            html += '</div>';
+
+            html += '<div style="margin-top: 2rem;"><h4 style="color: #2e7d32;">Next Steps: Identify Universal Capabilities</h4>';
+            html += '<p>Now analyze your scenarios to identify:</p><ul>';
+            html += '<li><strong>Universal capabilities:</strong> What skills/knowledge create value across ALL scenarios?</li>';
+            html += '<li><strong>Multi-scenario capabilities:</strong> Valuable in several but not all scenarios?</li>';
+            html += '<li><strong>Scenario-specific:</strong> Only valuable if one particular scenario unfolds?</li>';
+            html += '</ul>';
+            html += '<p style="margin-top: 1rem;"><strong>Strategy:</strong> Prioritize universal capabilities while maintaining flexibility for scenario-specific specialization as uncertainty resolves.</p>';
+            html += '</div>';
+
+            analysis.innerHTML = html;
+            output.style.display = 'block';
+        }
+
+        // Heterogeneity Analyzer
+        function analyzeHeterogeneity() {
+            const capabilities = document.getElementById('capabilities-input').value;
+            const knowledge = document.getElementById('knowledge-input').value;
+            const network = document.getElementById('network-input').value;
+            const values = document.getElementById('values-input').value;
+            const constraints = document.getElementById('constraints-input').value;
+
+            const output = document.getElementById('heterogeneity-output');
+            const analysis = document.getElementById('heterogeneity-analysis');
+
+            if (!capabilities && !knowledge && !network && !values && !constraints) {
+                analysis.innerHTML = '<p style="color: #c62828;">Please fill in at least some of your characteristics.</p>';
+                output.style.display = 'block';
+                return;
+            }
+
+            let html = '<div style="margin-bottom: 1.5rem;">';
+            html += '<h4 style="color: #1976d2;">Your Unique Agent Profile:</h4>';
+            
+            if (capabilities) {
+                html += `<div style="background: #e8f5e9; padding: 1rem; margin: 0.5rem 0; border-radius: 6px;">
+                    <strong>Capabilities:</strong> ${capabilities}
+                </div>`;
+            }
+            if (knowledge) {
+                html += `<div style="background: #e3f2fd; padding: 1rem; margin: 0.5rem 0; border-radius: 6px;">
+                    <strong>Knowledge:</strong> ${knowledge}
+                </div>`;
+            }
+            if (network) {
+                html += `<div style="background: #f3e5f5; padding: 1rem; margin: 0.5rem 0; border-radius: 6px;">
+                    <strong>Network:</strong> ${network}
+                </div>`;
+            }
+            if (values) {
+                html += `<div style="background: #fff9c4; padding: 1rem; margin: 0.5rem 0; border-radius: 6px;">
+                    <strong>Values:</strong> ${values}
+                </div>`;
+            }
+            if (constraints) {
+                html += `<div style="background: #fce4ec; padding: 1rem; margin: 0.5rem 0; border-radius: 6px;">
+                    <strong>Constraints/Resources:</strong> ${constraints}
+                </div>`;
+            }
+            html += '</div>';
+
+            html += '<div style="margin-top: 2rem;"><h4 style="color: #2e7d32;">Analysis & Strategy:</h4>';
+            html += '<p><strong>Key Insights:</strong></p><ul>';
+            html += '<li>Your unique combination of these characteristics creates opportunities invisible to "average student" thinking</li>';
+            html += '<li>Look for intersections where your heterogeneity provides distinctive value</li>';
+            html += '<li>Build networks that amplify your unique characteristics</li>';
+            html += '<li>Position yourself where system reorganization creates emergence (new roles/opportunities)</li>';
+            html += '</ul>';
+            
+            html += '<p style="margin-top: 1rem;"><strong>Next Steps:</strong></p><ol>';
+            html += '<li>Identify which capability combinations are rare and valuable</li>';
+            html += '<li>Find network connections that amplify your distinctive strengths</li>';
+            html += '<li>Look for emerging opportunities where your heterogeneity creates advantage</li>';
+            html += '<li>Build on your unique positioning rather than trying to be "average"</li>';
+            html += '</ol></div>';
+
+            analysis.innerHTML = html;
+            output.style.display = 'block';
+        }
+
+        // Quiz Functionality
+        const quizOptions = document.querySelectorAll('.quiz-option');
+        
+        quizOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                const question = this.closest('.quiz-question');
+                question.querySelectorAll('.quiz-option').forEach(opt => {
+                    opt.classList.remove('correct', 'incorrect');
+                });
+                
+                const isCorrect = this.dataset.correct === 'true';
+                this.classList.add(isCorrect ? 'correct' : 'incorrect');
+            });
+        });
+
+        function checkQuizAnswers() {
+            let correct = 0;
+            let total = 0;
+            
+            document.querySelectorAll('.quiz-question').forEach(question => {
+                const selected = question.querySelector('.quiz-option.correct, .quiz-option.incorrect');
+                if (selected) {
+                    total++;
+                    if (selected.classList.contains('correct')) {
+                        correct++;
+                    }
+                }
+            });
+            
+            const results = document.getElementById('quiz-results');
+            if (total === 0) {
+                results.textContent = 'Please answer some questions first!';
+                results.style.color = '#c62828';
+            } else {
+                const percentage = Math.round((correct / total) * 100);
+                results.textContent = `You got ${correct} out of ${total} correct (${percentage}%)`;
+                results.style.color = percentage >= 70 ? '#2e7d32' : '#f57c00';
+                
+                if (percentage >= 90) {
+                    results.textContent += ' - Excellent! You understand the key concepts.';
+                } else if (percentage >= 70) {
+                    results.textContent += ' - Good work! Review the sections where you missed questions.';
+                } else {
+                    results.textContent += ' - Review the chapter content and try again.';
+                }
+            }
+        }
+
+        function resetQuiz() {
+            document.querySelectorAll('.quiz-option').forEach(option => {
+                option.classList.remove('correct', 'incorrect');
+            });
+            document.getElementById('quiz-results').textContent = '';
+        }
+    </script>
+</body>
+</html>
